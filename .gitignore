@@ -1,0 +1,10 @@
+# OS / editor cruft only. The bulletin is meant to be public; nothing
+# user-relevant is excluded.
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*~
+.idea/
+.vscode/

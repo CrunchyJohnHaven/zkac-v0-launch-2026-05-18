@@ -1,0 +1,76 @@
+{
+  "binaries": {
+    "genesis_binary_sha256": "0745f534fc0ee9651cc8be91d7b0e4e20591553965894ddedeba7a7f40869309",
+    "standalone_verifier_binary_sha256": "0b83e0fe0d869ea49f5edbe9b253c4e1509ceeb21a81618c0dc6cbc084828fca"
+  },
+  "files": [
+    {
+      "name": ".gitignore",
+      "sha256": "84239a1c50aa0f879b572d3264f4c464d4c011df73e1023357dfc61dede085c9",
+      "size_bytes": 156
+    },
+    {
+      "name": "ANNOUNCEMENT_TEMPLATE.md",
+      "sha256": "f5e5c35ce86c4ae15c91b3540e01a8382f0f93b5de4508f94966bfd9ad1c5bce",
+      "size_bytes": 3384
+    },
+    {
+      "name": "LICENSE.md",
+      "sha256": "8801fdf157a4b4f4c6e7b2152b5c30c9942ecfd2e4118477099e1ea0d4c0e1aa",
+      "size_bytes": 8137
+    },
+    {
+      "name": "README.md",
+      "sha256": "8218c8a0a1fe660fe4c2b4f7aa65bb28a192fbb47c81861823e89838bde13781",
+      "size_bytes": 2445
+    },
+    {
+      "name": "VERIFY.md",
+      "sha256": "6a6a708ce1d13da98c2f1f8226d0fe9b129c3b10c2a7cd046547e32f2b2e9f51",
+      "size_bytes": 2914
+    },
+    {
+      "name": "anchor_receipt.bin",
+      "sha256": "155bbad5742730cdcbf15751f7214e384008fdde6617317d2cb7ce902d194725",
+      "size_bytes": 885
+    },
+    {
+      "name": "group_pubkey.hex",
+      "sha256": "e411ca31380249760466d22ff9886ddbbe005fcf24fc4cdd8007f59677258869",
+      "size_bytes": 64
+    },
+    {
+      "name": "log.bin",
+      "sha256": "cab6b439eb48c9efd788e6ae4852b4a9f2b6ca0314eba68527443536192c51fa",
+      "size_bytes": 196
+    },
+    {
+      "name": "protocol_text.txt",
+      "sha256": "aa1c448ff9822d5c70cc7ada568590dd8161d62eba4d5b31d5108cffb79d4730",
+      "size_bytes": 287
+    },
+    {
+      "name": "protocol_text_hash.hex",
+      "sha256": "2306090f7ffd9d514c54fe2bfd37aebf00ed974a02a6247d72bbd5a6d2e0efcf",
+      "size_bytes": 64
+    },
+    {
+      "name": "tail.hex",
+      "sha256": "03476844e3d94f3dbfd348658dcc334b36ebecf7b5df663ea0aaaf1c0d577283",
+      "size_bytes": 64
+    },
+    {
+      "name": "tail.hex.ots",
+      "sha256": "dd4c97641cf4663ebb066b38c1e82a50c57f42faf1613c49e602e9957ad6c259",
+      "size_bytes": 805
+    },
+    {
+      "name": "version.txt",
+      "sha256": "1a5e5f1dbabeff075dfefa4a1e0f3d150da60e461b8a94f00ae5d35c82a0b146",
+      "size_bytes": 8
+    }
+  ],
+  "genesis_digest_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "launch_timestamp_utc": "2026-05-19T03:32:36Z",
+  "schema": "zkac-v0-bulletin-manifest/1"
+}

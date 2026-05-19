@@ -1,0 +1,1 @@
+ZKAC v0 cooperative-with-safety protocol; no coercion of non-participants; no surveillance of non-participants; verifiable behavior via accompanying zero-knowledge proofs; reversibility on threshold consensus; public auditability of all state transitions; no financial primitives in v0.
